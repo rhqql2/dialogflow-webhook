@@ -6,12 +6,24 @@ app.use(bodyParser.json());
 
 const jadwal = {
   senin: {
-    "07.30": "Bahasa Indonesia",
-    "08.15": "PPKN"
+    "07.30": "Bahasa bali",
+    "08.15": "MTK"
   },
   selasa: {
     "07.30": "Matematika",
     "08.15": "IPA"
+  },
+  rabu: {
+    "07.30": "Bahasa Indonesia",
+    "08.15": "KKA"
+  },
+  kamis: {
+    "07.30": "KKA",
+    "08.15": "PPKN"
+  },
+  jumat: {
+    "07.30": "INFORMATIKA",
+    "08.15": "PPKN"
   }
 };
 
